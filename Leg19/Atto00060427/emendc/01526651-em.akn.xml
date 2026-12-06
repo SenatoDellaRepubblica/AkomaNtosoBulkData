@@ -6,7 +6,7 @@
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4"/>
-					<an:FRBRdate date="2026-11-10" name="presentazione"/>
+					<an:FRBRdate date="2026-12-01" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@"/>
-					<an:FRBRdate date="2026-11-10" name="presentazione"/>
+					<an:FRBRdate date="2026-12-01" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@.akn"/>
-					<an:FRBRdate date="2026-11-10" name="presentazione"/>
+					<an:FRBRdate date="2026-12-01" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,10 +37,11 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-11-10"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-01"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-11-10" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-01" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-01" actor="#commissione" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2025/C/G/2025/1/4/ita@/main" showAs="generation"/>
@@ -108,6 +109,11 @@
 				
 
 				<an:p style="text-align:justify">          nelle more della presentazione al Parlamento dell'annuale Legge Europea a porre in essere tutte le necessarie azioni per sanare le procedure di infrazione sopra menzionate garantendo la parità di trattamento giuridica ed economica tra personale precario e di ruolo anche per gli scatti di anzianità stipendiali, nonché la copertura annuale pari al 100 per cento dei posti vacanti e del turn over per il personale ausiliario e tecnico amministrativo (ATA) e a elevata qualificazione (EQ).</an:p>
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Accantonato</an:outcome>
+				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>
 	</an:amendment>

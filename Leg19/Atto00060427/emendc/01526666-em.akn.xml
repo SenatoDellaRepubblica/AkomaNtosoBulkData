@@ -6,7 +6,7 @@
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/5.25/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/5.25"/>
-					<an:FRBRdate date="2026-11-03" name="presentazione"/>
+					<an:FRBRdate date="2026-12-01" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2025/C/5.25/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@"/>
-					<an:FRBRdate date="2026-11-03" name="presentazione"/>
+					<an:FRBRdate date="2026-12-01" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@.akn"/>
-					<an:FRBRdate date="2026-11-03" name="presentazione"/>
+					<an:FRBRdate date="2026-12-01" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,10 +37,11 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-11-03"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-01"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-11-03" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-01" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-01" actor="#commissione" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2025/C/5.25/ita@/main" showAs="generation"/>
@@ -88,6 +89,11 @@
 				<an:p style="text-align:justify">
 					<an:i>Al comma 1, lettera e), aggiungere, in fine, le seguenti parole:</an:i>
 					 «, valorizzando le attività e le banche dati dell'Istituto superiore per la protezione e la ricerca ambientale (ISPRA) e del Sistema nazionale a rete per la protezione dell'ambiente (SNPA), assicurando l'integrazione e la comparabilità dei dati relativi al consumo e all'impermeabilizzazione del suolo, nonché la loro accessibilità pubblica, e prevedendo che il monitoraggio sia effettuato sulla base dello stato effettivo dei luoghi e delle relative funzioni ecosistemiche, indipendentemente dalla destinazione urbanistica delle aree, in coerenza con il regolamento (UE) 2024/1991 sul ripristino della natura».
+				</an:p>
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Respinto</an:outcome>
 				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>

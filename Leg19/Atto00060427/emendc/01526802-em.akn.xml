@@ -6,7 +6,7 @@
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/7.3/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/7.3"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-02" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2025/C/7.3/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-02" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@.akn"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-02" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,10 +37,11 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-11-24"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-02"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-11-24" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-02" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-02" actor="#commissione" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2025/C/7.3/ita@/main" showAs="generation"/>
@@ -111,6 +112,11 @@
 					 «
 					<an:i>0a)</an:i>
 					 prevedere che le vittime cittadine di Paesi terzi, indipendentemente dal loro status di soggiorno, non siano scoraggiate dal denunciare un reato e ricevano un trattamento non discriminatorio; assicurare, a tal fine, che l'accesso ai diritti fondamentali previsti dalla direttiva, con particolare riferimento al diritto di essere sentite e di ottenere una valutazione individuale delle esigenze di protezione, sia garantito senza che la condizione di soggiorno irregolare possa costituire ostacolo all'avvio delle tutele o motivo di immediata segnalazione ai fini dell'espulsione, valutando altresì le condizioni per il rilascio di una specifica autorizzazione al soggiorno per motivi di protezione della vittima;».
+				</an:p>
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Respinto</an:outcome>
 				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>
