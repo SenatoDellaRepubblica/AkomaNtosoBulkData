@@ -6,7 +6,7 @@
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/C/1.9/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/C/1.9"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-17" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2063/C/1.9/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-17" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@.akn"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-17" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,10 +37,11 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-11-24"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-17"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-11-24" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-17" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-17" actor="#commissione" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2063/C/1.9/ita@/main" showAs="generation"/>
@@ -73,6 +74,8 @@
 				<an:TLCPerson id="ID0EZH" href="http://dati.senato.it/senatore/36423" showAs="Roberto Maria Ferdinando Scarpinato"/>
 				<an:TLCPerson id="ID0EEAAC" href="http://dati.senato.it/senatore/36425" showAs="Elena Sironi"/>
 				<an:TLCPerson id="ID0EOAAC" href="http://dati.senato.it/senatore/32726" showAs="Mario Turco"/>
+				<an:TLCPerson id="ID0EYAAC" href="http://dati.senato.it/senatore/36429" showAs="Ylenia Zambito"/>
+				<an:TLCPerson id="ID0ECBAC" href="http://dati.senato.it/senatore/31725" showAs="Annamaria Furlan"/>
 			</an:references>
 		</an:meta>
 		<an:preface>
@@ -207,6 +210,16 @@
 					<an:span style="font-variant:small-caps;">Turco</an:span>
 				</an:docProponent>
 			</an:p>
+			<an:p>
+				<an:docProponent refersTo="#ID0EYAAC" as="#tipoSenatore">
+					<an:span style="font-variant:small-caps;">Zambito</an:span>
+				</an:docProponent>
+			</an:p>
+			<an:p>
+				<an:docProponent refersTo="#ID0ECBAC" as="#tipoSenatore">
+					<an:span style="font-variant:small-caps;">Furlan</an:span>
+				</an:docProponent>
+			</an:p>
 		</an:preface>
 		<an:amendmentBody>
 			<an:amendmentContent>
@@ -218,6 +231,11 @@
 					<an:i>con le seguenti: «</an:i>
 					riconoscendo il valore economico e sociale
 					<an:i>.»</an:i>
+				</an:p>
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Respinto</an:outcome>
 				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>

@@ -6,7 +6,7 @@
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2074/C/3.12/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2074/C/3.12"/>
-					<an:FRBRdate date="2026-11-11" name="presentazione"/>
+					<an:FRBRdate date="2026-12-09" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2074/C/3.12/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@"/>
-					<an:FRBRdate date="2026-11-11" name="presentazione"/>
+					<an:FRBRdate date="2026-12-09" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@.akn"/>
-					<an:FRBRdate date="2026-11-11" name="presentazione"/>
+					<an:FRBRdate date="2026-12-09" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,10 +37,11 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-11-11"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-09"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-11-11" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-09" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-09" actor="#commissione" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2074/C/3.12/ita@/main" showAs="generation"/>
@@ -106,6 +107,11 @@
 					          
 					<an:i>e) alla fine del comma 2 aggiungere i seguenti periodi:</an:i>
 					 «Qualora per i veicoli oggetto dei contratti cui si applica la sospensione sia previsto un patto contrattuale o impegno unilaterale di riacquisto, il relativo valore residuo o prezzo di riacquisto è rimodulato per difetto in misura pari al deprezzamento del mezzo connesso e conseguente al periodo di sospensione dei canoni e alla proroga del termine finale del contratto. Nel caso di cui al periodo precedente, rimane in capo all'impresa che ha richiesto la sospensione anche il pagamento degli elementi accessori per il periodo oggetto di proroga. Ove ne ricorrano le condizioni sono prorogati gli effetti agevolativi previsti dal Fondo di garanzia per le piccole e medie imprese di cui all'articolo 2, comma 100, lettera a), della legge 23 dicembre 1996, n. 662, nonché quelli di cui all'articolo 2 del decreto-legge 21 giugno 2013, n. 69, convertito, con modificazioni, dalla legge 9 agosto 2013, n. 98.».
+				</an:p>
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Respinto</an:outcome>
 				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>

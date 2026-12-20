@@ -6,7 +6,7 @@
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/C/1.2/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/C/1.2"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-17" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2063/C/1.2/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-17" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@.akn"/>
-					<an:FRBRdate date="2026-11-24" name="presentazione"/>
+					<an:FRBRdate date="2026-12-17" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,10 +37,11 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-11-24"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-17"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-11-24" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-17" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-17" actor="#commissione" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2063/C/1.2/ita@/main" showAs="generation"/>
@@ -265,6 +266,11 @@
 					 e 
 					<an:i>o)</an:i>
 					 e 118, quarto comma, della Costituzione, nonché in conformità alla Convenzione delle Nazioni Unite sui diritti delle persone con disabilità, adottata il 13 dicembre 2006, ratificata ai sensi della legge 3 marzo 2009, n. 18, nonché alle disposizioni della legge 5 febbraio 1992, n. 104, della legge 8 novembre 2000, n. 328, della legge 22 dicembre 2021, n. 227 e della legge 23 marzo 2023, n. 33.»
+				</an:p>
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Ritirato e trasformato in G/2063/10/10</an:outcome>
 				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>
