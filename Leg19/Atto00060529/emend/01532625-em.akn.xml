@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<an:akomaNtoso xmlns:an="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03" xmlns:xp_0="http://www.w3.org/2001/XMLSchema-instance" xp_0:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03 ../../Akoma/3.0/akomantoso30.xsd">
+<an:akomaNtoso xmlns:auto-ns1="http://www.w3.org/2001/XMLSchema-instance" xmlns:an="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03" auto-ns1:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03 ../../Akoma/3.0/akomantoso30.xsd">
 	<an:amendment contains="originalVersion">
 		<an:meta>
 			<an:identification xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03" source="#redattore">
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/A/7.2/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/A/7.2"/>
-					<an:FRBRdate date="2026-12-18" name="presentazione"/>
+					<an:FRBRdate date="2026-12-22" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/2063/A/7.2/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@"/>
-					<an:FRBRdate date="2026-12-18" name="presentazione"/>
+					<an:FRBRdate date="2026-12-22" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@.akn"/>
-					<an:FRBRdate date="2026-12-18" name="presentazione"/>
+					<an:FRBRdate date="2026-12-22" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,192 +37,147 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-12-18"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-22"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-12-18" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-22" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-22" actor="#aula" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/2063/A/7.2/ita@/main" showAs="generation"/>
-				<an:activeRef id="ar1" href="http://dati.senato.it/Ddl/19/2063" showAs="Ddl 2063"/>
+				<an:activeRef id="ar1" href="http://dati.senato.it/DDL/19/2063" showAs="DDL 2063"/>
 				<an:TLCOrganization id="redattore" showAs="Servizio Informatica del Senato della Repubblica" href="/dati.senato.it/osr/Senato/Servizio Informatica"/>
 				<an:TLCOrganization id="senato" showAs="Senato della Repubblica" href="/dati.senato.it/osr/Senato"/>
 				<an:TLCOrganization id="camera" showAs="Camera dei Deputati" href="/dati.senato.it/osr/Camera"/>
 				<an:TLCRole id="tipoSenatore" href="http://dati.senato.it/Senatore" showAs="Senatore"/>
-				<an:TLCPerson id="ID0E5" href="http://dati.senato.it/senatore/36406" showAs="Orfeo Mazzella"/>
-				<an:TLCPerson id="ID0EIB" href="http://dati.senato.it/senatore/32600" showAs="Maria Domenica Castellone"/>
-				<an:TLCPerson id="ID0ESB" href="http://dati.senato.it/senatore/32644" showAs="Barbara Guidolin"/>
-				<an:TLCPerson id="ID0E3B" href="http://dati.senato.it/senatore/32691" showAs="Elisa Pirro"/>
-				<an:TLCPerson id="ID0EGC" href="http://dati.senato.it/senatore/36381" showAs="Vincenza Aloisio"/>
-				<an:TLCPerson id="ID0EQC" href="http://dati.senato.it/senatore/36385" showAs="Dolores Bevilacqua"/>
-				<an:TLCPerson id="ID0E1C" href="http://dati.senato.it/senatore/32851" showAs="Anna Bilotti"/>
-				<an:TLCPerson id="ID0EED" href="http://dati.senato.it/senatore/33065" showAs="Roberto Cataldi"/>
-				<an:TLCPerson id="ID0EOD" href="http://dati.senato.it/senatore/32608" showAs="Marco Croatti"/>
-				<an:TLCPerson id="ID0EYD" href="http://dati.senato.it/senatore/36391" showAs="Concetta Damante"/>
-				<an:TLCPerson id="ID0ECE" href="http://dati.senato.it/senatore/32619" showAs="Gabriella Di Girolamo"/>
-				<an:TLCPerson id="ID0EPE" href="http://dati.senato.it/senatore/32634" showAs="Barbara Floridia"/>
-				<an:TLCPerson id="ID0E2E" href="http://dati.senato.it/senatore/32640" showAs="Felicia Gaudiano"/>
-				<an:TLCPerson id="ID0EFF" href="http://dati.senato.it/senatore/32653" showAs="Ettore Antonio Licheri"/>
-				<an:TLCPerson id="ID0ERF" href="http://dati.senato.it/senatore/36434" showAs="Sabrina Licheri"/>
-				<an:TLCPerson id="ID0E4F" href="http://dati.senato.it/senatore/36404" showAs="Ada Lopreiato"/>
-				<an:TLCPerson id="ID0EHG" href="http://dati.senato.it/senatore/32655" showAs="Pietro Lorefice"/>
-				<an:TLCPerson id="ID0ERG" href="http://dati.senato.it/senatore/32658" showAs="Alessandra Maiorino"/>
-				<an:TLCPerson id="ID0E2G" href="http://dati.senato.it/senatore/29132" showAs="Bruno Marton"/>
-				<an:TLCPerson id="ID0EFH" href="http://dati.senato.it/senatore/32673" showAs="Gisella Naturale"/>
-				<an:TLCPerson id="ID0EPH" href="http://dati.senato.it/senatore/32681" showAs="Stefano Patuanelli"/>
-				<an:TLCPerson id="ID0EZH" href="http://dati.senato.it/senatore/36417" showAs="Luca Pirondini"/>
-				<an:TLCPerson id="ID0EEAAC" href="http://dati.senato.it/senatore/36423" showAs="Roberto Maria Ferdinando Scarpinato"/>
-				<an:TLCPerson id="ID0EOAAC" href="http://dati.senato.it/senatore/36425" showAs="Elena Sironi"/>
-				<an:TLCPerson id="ID0EYAAC" href="http://dati.senato.it/senatore/32726" showAs="Mario Turco"/>
+				<an:TLCPerson id="IDCXOSZQNCUJ2EHHQ2VNNNTWG21LQB1JRUHM34NYBMTALMOOJ0TDYI" href="http://dati.senato.it/senatore/36406" showAs="Orfeo Mazzella"/>
+				<an:TLCPerson id="IDCV0J5OLZNTHKIV3EMQXSXMBN0FRH3HVQSP3NLKJULA2FMEG2RL1" href="http://dati.senato.it/senatore/32600" showAs="Maria Domenica Castellone"/>
+				<an:TLCPerson id="ID2OOBQFXKKF0XJHRS5SPGSLT02OAWAZOPK2ARJ1MJTNF3IWITLV0C" href="http://dati.senato.it/senatore/32644" showAs="Barbara Guidolin"/>
+				<an:TLCPerson id="ID2TJQ0GJXPUC3BFFKRFDWENLXUKGK5PAJNIMK1CBDX4RXT4WYTKH" href="http://dati.senato.it/senatore/32691" showAs="Elisa Pirro"/>
+				<an:TLCPerson id="IDTVJXTVQN2V1UGKA0HEU5423QFNAFORAPTFQRNRBAHL1LVFOJUVAN" href="http://dati.senato.it/senatore/36381" showAs="Vincenza Aloisio"/>
+				<an:TLCPerson id="ID0JYF5GPWB4OBLWOHZLNUHCW0UPR53HFIPF5MAUJCN0NMVHPPJSXN" href="http://dati.senato.it/senatore/36385" showAs="Dolores Bevilacqua"/>
+				<an:TLCPerson id="IDK2HSQVSM34IFE3QRO54CL2O4DF2WY1UEVOS4ISN0IH123XUU0DGO" href="http://dati.senato.it/senatore/32851" showAs="Anna Bilotti"/>
+				<an:TLCPerson id="IDAPHZHKKL55EPGWFVBRL1WHVGJHJZZSGLIB1YPIJ0EKNLPCA05SDB" href="http://dati.senato.it/senatore/33065" showAs="Roberto Cataldi"/>
+				<an:TLCPerson id="IDY1UY1SK4HWN2PTHHJDF4CW3P0JLFNID0HL55EYFKZD144D001NZH" href="http://dati.senato.it/senatore/32608" showAs="Marco Croatti"/>
+				<an:TLCPerson id="ID5OWYHSZFAEDJEBUVP54GSXT4ZBT4RJQKXVDXFWJSHB3ADMX5CJVE" href="http://dati.senato.it/senatore/36391" showAs="Concetta Damante"/>
+				<an:TLCPerson id="IDH0LLSHGROKXWFDX1QYW53SACMMRGL2CX5LXTKOJFOHNGAZGRUVGK" href="http://dati.senato.it/senatore/32619" showAs="Gabriella Di Girolamo"/>
+				<an:TLCPerson id="IDGNC3WUGLXWSXCPBQ3E2W0NY1IHOYUWQ0SJVCLEIGNSFUX5GB25NJ" href="http://dati.senato.it/senatore/32634" showAs="Barbara Floridia"/>
+				<an:TLCPerson id="IDCJIQS5WW0R3UDTXS2TWIRAYKKG1BAN4XNRE0JXKPU0KQ0KZAWAWD" href="http://dati.senato.it/senatore/32640" showAs="Felicia Gaudiano"/>
+				<an:TLCPerson id="IDMEZFOP4AYV0GNSZBEJ0S1M2FIIDMB0V2CXQGYZI5WPNXOP0TPOCL" href="http://dati.senato.it/senatore/32653" showAs="Ettore Antonio Licheri"/>
+				<an:TLCPerson id="ID5HGBPFMGZ0OFJ4USJGEQQ3RTDPL41RKC3YRW4LK0KMPRDBKIJJQF" href="http://dati.senato.it/senatore/36434" showAs="Sabrina Licheri"/>
+				<an:TLCPerson id="IDOHKSXOMQCOBPPAGERUV5CPIZEENOUINMMGSRBPD5DZRH0PLQQWXC" href="http://dati.senato.it/senatore/36404" showAs="Ada Lopreiato"/>
+				<an:TLCPerson id="ID14RF4KLQITRGJVI3MMF05MNEIE1BQOW24PNCASNKCFRBOGXJII3O" href="http://dati.senato.it/senatore/32655" showAs="Pietro Lorefice"/>
+				<an:TLCPerson id="ID53HNIOMLNU4WEZLHE4BQP0Q4XPRZ5VRFMKRSWHCZMKPG5SHQIZHF" href="http://dati.senato.it/senatore/32658" showAs="Alessandra Maiorino"/>
+				<an:TLCPerson id="IDBCDLUJJDXLW2E52TQDZWF4NDQKNGGUNC45VFTYEP0D1OGCADRXQJ" href="http://dati.senato.it/senatore/29132" showAs="Bruno Marton"/>
+				<an:TLCPerson id="IDQ32LFUOEUQZWH21VSIQU2JZHVEQ4XM1A0CL4NXO2A4LOKVVVVXTB" href="http://dati.senato.it/senatore/32673" showAs="Gisella Naturale"/>
+				<an:TLCPerson id="IDXXK5SOJZOPOPNI1CP2HN31JMMKIEACOEE30EANKOCSWLC2VNAOTF" href="http://dati.senato.it/senatore/32681" showAs="Stefano Patuanelli"/>
+				<an:TLCPerson id="IDCP45KIH0J51JGQESW2OZRTO1XFDS5PU5YMJ014D25DRDFZJMYHZF" href="http://dati.senato.it/senatore/36417" showAs="Luca Pirondini"/>
+				<an:TLCPerson id="IDQNHS34HKN00MFPCRPHPMG1XSTIE30KFDERGYSKN51EARFKSM2AHG" href="http://dati.senato.it/senatore/36423" showAs="Roberto Maria Ferdinando Scarpinato"/>
+				<an:TLCPerson id="IDGTKKVU31GKLMOBXLGGMEKUUQRBCBXZCSN4U4EGI1S1N4EMYY4ZD" href="http://dati.senato.it/senatore/36425" showAs="Elena Sironi"/>
+				<an:TLCPerson id="IDSQQP0TS1VM34MJOPH0MVMCZ5EFB5PV4SBFJEM4DXQCLTXCFPCMNM" href="http://dati.senato.it/senatore/32726" showAs="Mario Turco"/>
 			</an:references>
 		</an:meta>
 		<an:preface>
 			<an:p>
-				<an:affectedDocument href="#ar1">Ddl 2063</an:affectedDocument>
+				<an:affectedDocument href="#ar1">DDL 2063</an:affectedDocument>
 			</an:p>
 			<an:p>
 				<an:docNumber>Emendamento n. 7.2</an:docNumber>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E5" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Mazzella</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDCXOSZQNCUJ2EHHQ2VNNNTWG21LQB1JRUHM34NYBMTALMOOJ0TDYI" as="#tipoSenatore">Orfeo Mazzella</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EIB" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Castellone</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDCV0J5OLZNTHKIV3EMQXSXMBN0FRH3HVQSP3NLKJULA2FMEG2RL1" as="#tipoSenatore">Maria Domenica Castellone</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0ESB" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Guidolin</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID2OOBQFXKKF0XJHRS5SPGSLT02OAWAZOPK2ARJ1MJTNF3IWITLV0C" as="#tipoSenatore">Barbara Guidolin</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E3B" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Pirro</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID2TJQ0GJXPUC3BFFKRFDWENLXUKGK5PAJNIMK1CBDX4RXT4WYTKH" as="#tipoSenatore">Elisa Pirro</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EGC" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Aloisio</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDTVJXTVQN2V1UGKA0HEU5423QFNAFORAPTFQRNRBAHL1LVFOJUVAN" as="#tipoSenatore">Vincenza Aloisio</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EQC" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Bevilacqua</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID0JYF5GPWB4OBLWOHZLNUHCW0UPR53HFIPF5MAUJCN0NMVHPPJSXN" as="#tipoSenatore">Dolores Bevilacqua</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E1C" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Bilotti</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDK2HSQVSM34IFE3QRO54CL2O4DF2WY1UEVOS4ISN0IH123XUU0DGO" as="#tipoSenatore">Anna Bilotti</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EED" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Cataldi</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDAPHZHKKL55EPGWFVBRL1WHVGJHJZZSGLIB1YPIJ0EKNLPCA05SDB" as="#tipoSenatore">Roberto Cataldi</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EOD" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Croatti</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDY1UY1SK4HWN2PTHHJDF4CW3P0JLFNID0HL55EYFKZD144D001NZH" as="#tipoSenatore">Marco Croatti</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EYD" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Damante</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID5OWYHSZFAEDJEBUVP54GSXT4ZBT4RJQKXVDXFWJSHB3ADMX5CJVE" as="#tipoSenatore">Concetta Damante</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0ECE" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Di</an:span>
-					 
-					<an:span style="font-variant:small-caps;">Girolamo</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDH0LLSHGROKXWFDX1QYW53SACMMRGL2CX5LXTKOJFOHNGAZGRUVGK" as="#tipoSenatore">Gabriella Di Girolamo</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EPE" as="#tipoSenatore">
-					<an:span style="font-variant:normal;">Barbara </an:span>
-					<an:span style="font-variant:small-caps;">Floridia</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDGNC3WUGLXWSXCPBQ3E2W0NY1IHOYUWQ0SJVCLEIGNSFUX5GB25NJ" as="#tipoSenatore">Barbara Floridia</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E2E" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Gaudiano</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDCJIQS5WW0R3UDTXS2TWIRAYKKG1BAN4XNRE0JXKPU0KQ0KZAWAWD" as="#tipoSenatore">Felicia Gaudiano</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EFF" as="#tipoSenatore">
-					<an:span style="font-variant:normal;">Ettore Antonio </an:span>
-					<an:span style="font-variant:small-caps;">Licheri</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDMEZFOP4AYV0GNSZBEJ0S1M2FIIDMB0V2CXQGYZI5WPNXOP0TPOCL" as="#tipoSenatore">Ettore Antonio Licheri</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0ERF" as="#tipoSenatore">
-					<an:span style="font-variant:normal;">Sabrina </an:span>
-					<an:span style="font-variant:small-caps;">Licheri</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID5HGBPFMGZ0OFJ4USJGEQQ3RTDPL41RKC3YRW4LK0KMPRDBKIJJQF" as="#tipoSenatore">Sabrina Licheri</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E4F" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Lopreiato</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDOHKSXOMQCOBPPAGERUV5CPIZEENOUINMMGSRBPD5DZRH0PLQQWXC" as="#tipoSenatore">Ada Lopreiato</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EHG" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Lorefice</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID14RF4KLQITRGJVI3MMF05MNEIE1BQOW24PNCASNKCFRBOGXJII3O" as="#tipoSenatore">Pietro Lorefice</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0ERG" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Maiorino</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#ID53HNIOMLNU4WEZLHE4BQP0Q4XPRZ5VRFMKRSWHCZMKPG5SHQIZHF" as="#tipoSenatore">Alessandra Maiorino</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E2G" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Marton</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDBCDLUJJDXLW2E52TQDZWF4NDQKNGGUNC45VFTYEP0D1OGCADRXQJ" as="#tipoSenatore">Bruno Marton</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EFH" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Naturale</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDQ32LFUOEUQZWH21VSIQU2JZHVEQ4XM1A0CL4NXO2A4LOKVVVVXTB" as="#tipoSenatore">Gisella Naturale</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EPH" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Patuanelli</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDXXK5SOJZOPOPNI1CP2HN31JMMKIEACOEE30EANKOCSWLC2VNAOTF" as="#tipoSenatore">Stefano Patuanelli</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EZH" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Pirondini</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDCP45KIH0J51JGQESW2OZRTO1XFDS5PU5YMJ014D25DRDFZJMYHZF" as="#tipoSenatore">Luca Pirondini</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EEAAC" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Scarpinato</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDQNHS34HKN00MFPCRPHPMG1XSTIE30KFDERGYSKN51EARFKSM2AHG" as="#tipoSenatore">Roberto Maria Ferdinando Scarpinato</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EOAAC" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Sironi</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDGTKKVU31GKLMOBXLGGMEKUUQRBCBXZCSN4U4EGI1S1N4EMYY4ZD" as="#tipoSenatore">Elena Sironi</an:docProponent>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0EYAAC" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Turco</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDSQQP0TS1VM34MJOPH0MVMCZ5EFB5PV4SBFJEM4DXQCLTXCFPCMNM" as="#tipoSenatore">Mario Turco</an:docProponent>
 			</an:p>
 		</an:preface>
 		<an:amendmentBody>
 			<an:amendmentContent>
-				<an:p style="margin-bottom:0cm;text-align:justify;line-height:normal;background:white;">
+				
+
+				<an:p>
 					<an:i>Al comma 1, primo periodo, dopo le parole:</an:i>
 					 «altre figure professionali dell'area sociosanitaria» 
 					<an:i>aggiungere le seguenti:</an:i>
 					 «e nell'area del 
 					<an:i>disability management</an:i>
 					.»
+				</an:p>
+				
+
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Respinto</an:outcome>
 				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>

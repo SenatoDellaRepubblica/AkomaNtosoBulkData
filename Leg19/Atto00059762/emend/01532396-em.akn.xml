@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
-<an:akomaNtoso xmlns:an="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03" xmlns:xp_0="http://www.w3.org/2001/XMLSchema-instance" xp_0:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03 ../../Akoma/3.0/akomantoso30.xsd">
+<an:akomaNtoso xmlns:auto-ns1="http://www.w3.org/2001/XMLSchema-instance" xmlns:an="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03" auto-ns1:schemaLocation="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03 ../../Akoma/3.0/akomantoso30.xsd">
 	<an:amendment contains="originalVersion">
 		<an:meta>
 			<an:identification xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03" source="#redattore">
 				<an:FRBRWork>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/1736/A/1.100/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/1736/A/1.100"/>
-					<an:FRBRdate date="2026-12-18" name="presentazione"/>
+					<an:FRBRdate date="2026-12-23" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="wcompmain" href="http://dati.senato.it/19/Emend/S/1736/A/1.100/main" showAs="emendamento" name="emendamento"/>
@@ -19,7 +19,7 @@
 				<an:FRBRExpression>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@/main"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@"/>
-					<an:FRBRdate date="2026-12-18" name="presentazione"/>
+					<an:FRBRdate date="2026-12-23" name="presentazione"/>
 					<an:FRBRauthor href="#senato"/>
 					<an:componentInfo>
 						<an:componentData id="ecompmain" href="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@/main" showAs="emendamento" name="emendamento"/>
@@ -29,7 +29,7 @@
 				<an:FRBRManifestation>
 					<an:FRBRthis value="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@/main.xml"/>
 					<an:FRBRuri value="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@.akn"/>
-					<an:FRBRdate date="2026-12-18" name="presentazione"/>
+					<an:FRBRdate date="2026-12-23" name="presentazione"/>
 					<an:FRBRauthor href="#redattore"/>
 					<an:componentInfo>
 						<an:componentData id="mcompmain" href="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@/main.xml" showAs="emendamento" name="emendamento"/>
@@ -37,36 +37,41 @@
 				</an:FRBRManifestation>
 			</an:identification>
 			<an:lifecycle source="#redattore">
-				<an:eventRef source="#ro1" id="event1" date="2026-12-18"/>
+				<an:eventRef source="#ro1" id="event1" date="2026-12-23"/>
 			</an:lifecycle>
 			<an:workflow source="#redattore">
-				<an:step id="step1" date="2026-12-18" actor="#senato" outcome="presentazione"/>
+				<an:step id="step1" date="2026-12-23" actor="#senato" outcome="presentazione"/>
+				<an:step id="step2" date="2026-12-23" actor="#aula" outcome="esito" refersTo="#esito"/>
 			</an:workflow>
 			<an:references source="#redattore">
 				<an:original id="ro1" href="http://dati.senato.it/19/Emend/S/1736/A/1.100/ita@/main" showAs="generation"/>
-				<an:activeRef id="ar1" href="http://dati.senato.it/Ddl/19/1736" showAs="Ddl 1736"/>
+				<an:activeRef id="ar1" href="http://dati.senato.it/DDL/19/1736" showAs="DDL 1736"/>
 				<an:TLCOrganization id="redattore" showAs="Servizio Informatica del Senato della Repubblica" href="/dati.senato.it/osr/Senato/Servizio Informatica"/>
 				<an:TLCOrganization id="senato" showAs="Senato della Repubblica" href="/dati.senato.it/osr/Senato"/>
 				<an:TLCOrganization id="camera" showAs="Camera dei Deputati" href="/dati.senato.it/osr/Camera"/>
 				<an:TLCRole id="tipoSenatore" href="http://dati.senato.it/Senatore" showAs="Senatore"/>
-				<an:TLCPerson id="ID0E6" href="http://dati.senato.it/senatore/36407" showAs="Filippo Melchiorre"/>
+				<an:TLCPerson id="IDSI5WYQR0GMXLPCGVUBT4LWGU1DZML311WAW20LK5NBQCCCKWFCDN" href="http://dati.senato.it/senatore/36407" showAs="Filippo Melchiorre"/>
+				<an:TLCPerson id="ID554WREMZVXN1ERDKQRHXE03PLCVOEI0CC2E4HSFWC4BK12ABU14M" href="http://dati.senato.it/senatore/1407" showAs="Lucio Malan"/>
 			</an:references>
 		</an:meta>
 		<an:preface>
 			<an:p>
-				<an:affectedDocument href="#ar1">Ddl 1736</an:affectedDocument>
+				<an:affectedDocument href="#ar1">DDL 1736</an:affectedDocument>
 			</an:p>
 			<an:p>
-				<an:docNumber>Emendamento n. 1.100 (già 1.1)</an:docNumber>
+				<an:docNumber>Emendamento n. 1.100</an:docNumber>
 			</an:p>
 			<an:p>
-				<an:docProponent refersTo="#ID0E6" as="#tipoSenatore">
-					<an:span style="font-variant:small-caps;">Melchiorre</an:span>
-				</an:docProponent>
+				<an:docProponent refersTo="#IDSI5WYQR0GMXLPCGVUBT4LWGU1DZML311WAW20LK5NBQCCCKWFCDN" as="#tipoSenatore">Filippo Melchiorre</an:docProponent>
+			</an:p>
+			<an:p>
+				<an:docProponent refersTo="#ID554WREMZVXN1ERDKQRHXE03PLCVOEI0CC2E4HSFWC4BK12ABU14M" as="#tipoSenatore">Lucio Malan</an:docProponent>
 			</an:p>
 		</an:preface>
 		<an:amendmentBody>
 			<an:amendmentContent>
+				
+
 				<an:p>
 					<an:i>Al comma 1, capoverso 48, sostituire le parole:</an:i>
 					 «dall'anno 2026» 
@@ -76,7 +81,20 @@
 				</an:p>
 				
 
-				<an:p style="text-align:justify">          Conseguentemente, al comma 2, sostituire le parole: «dall'anno 2026» con le seguenti: : «dall'anno 2027».</an:p>
+				<an:p>          Conseguentemente, al comma 2, sostituire le parole: «dall'anno 2026» con le seguenti: : «dall'anno 2027».</an:p>
+				
+
+				<an:p>________________</an:p>
+				
+
+				<an:p>(*) Firma aggiunta in corso di seduta</an:p>
+				
+
+			</an:amendmentContent>
+			<an:amendmentContent>
+				<an:p xmlns="http://docs.oasis-open.org/legaldocml/ns/akn/3.0/CSD03">
+					<an:outcome id="esito">Approvato</an:outcome>
+				</an:p>
 			</an:amendmentContent>
 		</an:amendmentBody>
 	</an:amendment>
