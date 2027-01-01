@@ -57,4 +57,4 @@ CC BY 4.0
 
 ## Aggiornamento ##
 
-Ultimo aggiornamento: 17:00:02 01/01/2027
+Ultimo aggiornamento: 18:00:02 01/01/2027
